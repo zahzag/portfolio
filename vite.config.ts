@@ -19,5 +19,5 @@ const __dirname = path.dirname(__filename);
 // });
 export default defineConfig({
   plugins: [react(), tailwindcss(), viteSingleFile()],
-  base: '/', // Add this line
+  base: '/portfolio/', // Add this line
 })
