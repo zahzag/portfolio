@@ -96,7 +96,7 @@ export default function About() {
                   className="flex items-center justify-between text-xs text-slate-400 hover:text-amber-400 transition-colors">
                   LinkedIn <ExternalLink size={10} />
                 </a>
-                <a href="https://scholar.google.com/ayman-zahir" target="_blank" rel="noopener noreferrer"
+                <a href="https://scholar.google.com/citations?user=9kUyj9IAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"
                   className="flex items-center justify-between text-xs text-slate-400 hover:text-amber-400 transition-colors">
                   Scholar <ExternalLink size={10} />
                 </a>

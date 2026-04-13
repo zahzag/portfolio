@@ -125,7 +125,7 @@ export default function Contact() {
               <div className="space-y-3">
                 {[
                   { label: 'LinkedIn', href: 'https://linkedin.com/in/ayman-zahir', icon: ExternalLink, desc: 'Professional network' },
-                  { label: 'Google Scholar', href: 'https://scholar.google.com/ayman-zahir', icon: ExternalLink, desc: 'Research publications' },
+                  { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=9kUyj9IAAAAJ&hl=en', icon: ExternalLink, desc: 'Research publications' },
                 ].map(profile => (
                   <a
                     key={profile.label}

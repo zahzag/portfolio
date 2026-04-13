@@ -99,7 +99,7 @@ export default function Home() {
                 </span>
                 <span className="industry-badge">
                   <Code2 size={10} />
-                  Full-Stack Engineer
+                  Backend Engineer
                 </span>
               </motion.div>
 
@@ -132,7 +132,7 @@ export default function Home() {
                 className="text-slate-400 text-base leading-relaxed mb-8"
               >
                 Also a seasoned{' '}
-                <span className="text-emerald-400 font-semibold">Full-Stack Engineer & Data Scientist</span>
+                <span className="text-emerald-400 font-semibold">Backend Engineer & Data Scientist</span>
                 {' '}delivering production-grade systems at Capgemini Engineering.
               </motion.p>
 
@@ -170,7 +170,7 @@ export default function Home() {
                   <ArrowRight size={16} />
                 </Link>
                 <a
-                  href="https://scholar.google.com/ayman-zahir"
+                  href="https://scholar.google.com/citations?user=9kUyj9IAAAAJ&hl=en"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-outline"
