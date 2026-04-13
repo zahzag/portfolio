@@ -12,14 +12,11 @@ export default function Contact() {
   const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
 
-    useEffect(() => {
-    emailjs.init({
-      publicKey: 'I2O3WzMqb5thLDCYU',
-      limitRate: {
-        id: 'app',
-        throttle: 50,
-      },
-    });
+  useEffect(() => {
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+    if (publicKey) {
+      emailjs.init(publicKey);
+    }
   }, []);
 
   const validate = () => {
