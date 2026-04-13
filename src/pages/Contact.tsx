@@ -13,10 +13,7 @@ export default function Contact() {
   const [errors, setErrors] = useState<Record<string, string>>({});
 
   useEffect(() => {
-    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
-    if (publicKey) {
-      emailjs.init(publicKey);
-    }
+    emailjs.init('I2O3WzMqb5thLDCYU');
   }, []);
 
   const validate = () => {
@@ -36,12 +33,8 @@ export default function Contact() {
     setLoading(true);
 
     try {
-      const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-      const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-      const receiverEmail = import.meta.env.VITE_EMAILJS_RECEIVER_EMAIL;
-
-      await emailjs.send(serviceId, templateId, {
-        to_email: receiverEmail,
+      await emailjs.send('service_zug8yzg', 'template_vq8f2bs', {
+        to_email: 'aymanzahir3@gmail.com',
         from_name: formData.name,
         from_email: formData.email,
         subject: formData.subject,
