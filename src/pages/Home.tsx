@@ -195,7 +195,7 @@ export default function Home() {
                 {/* Main image container */}
                 <div className="relative rounded-3xl overflow-hidden glass-card p-2 border-2 border-amber-400/50 glow-gold shadow-2xl shadow-amber-500/20">
                   <img 
-                    src="/profile.jpg" 
+                    src={`${import.meta.env.BASE_URL}profile.jpg`}
                     alt="Ayman Zahir" 
                     className="w-full h-auto rounded-2xl object-cover"
                     onError={(e) => {

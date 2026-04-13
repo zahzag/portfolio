@@ -35,7 +35,7 @@ export default function About() {
             >
               <div className="relative rounded-2xl overflow-hidden glass-card p-1 border-2 border-amber-400/50 glow-gold shadow-2xl shadow-amber-500/30">
               <img 
-                src="/profile.jpg" 
+                src={`${import.meta.env.BASE_URL}profile.jpg`}
                 alt="Ayman Zahir" 
                 className="w-full h-auto rounded-xl object-cover aspect-[3/4]"
                 onError={(e) => {
