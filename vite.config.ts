@@ -18,6 +18,6 @@ const __dirname = path.dirname(__filename);
 //   },
 // });
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), tailwindcss(), viteSingleFile()],
   base: '/portfolio/', // Add this line
 })
