@@ -41,7 +41,7 @@ import AdminDashboard from './pages/admin/AdminDashboard';
 
 export default function App() {
   return (
-    <Router>
+    <Router basename="/portfolio">
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
